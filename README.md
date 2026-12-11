@@ -4,6 +4,10 @@
 
 > **Data snapshot: 11 December 2026.** Policy rates change after every MPC meeting. Always verify the latest numbers on [rbi.org.in](https://www.rbi.org.in/) before an exam, interview, or credit decision.
 
+### How to use the diagrams
+
+GitHub renders every Mermaid block automatically. Read the diagram first, then the table beneath it. To zoom, edit, or export a diagram, copy its code block into [mermaid.live](https://mermaid.live/). The source of every diagram lives beside the explanation, so you can update it when a rate or officeholder changes.
+
 ---
 
 ## What is inside
@@ -571,7 +575,9 @@ All current facts are cross-checked against official RBI sources as of **11 Dece
 - [RBI notifications](https://www.rbi.org.in/Scripts/NotificationUser.aspx)
 - [RBI press release — December 2026 MPC resolution](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116)
 - [RBI press release — October 2026 MPC minutes](https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=63839)
+- [Business Standard — December 2026 policy coverage, projections, and votes](https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-gdp-growth-126120400246_1.html)
 - [DICGC — deposit insurance](https://www.dicgc.org.in/)
+- [DICGC — risk-based premium framework, 2026](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62183)
 - [BRBNMPL](https://brbnmpl.co.in/)
 - [ReBIT](https://rebit.org.in/)
 - [IFTAS](https://www.iftas.in/)
