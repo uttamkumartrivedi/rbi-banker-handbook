@@ -10,7 +10,7 @@ flowchart TD
         SY1["Government of India<br/>accounts, borrowing, WMA, debt management"]
         SY2["Banks<br/>repo, SDF, MSF, CRR, SLR, settlement"]
         SY3["Households and firms<br/>deposits, loans, currency, payments"]
-        SY4["Money and bond markets<br/>G-secs, T-bills, OMO, yields"]
+        SY4["Money and bond markets<br/>G-secs, T-bills, SDLs, OMO, yields"]
         SY5["Forex market<br/>FEMA, reserves, intervention, swaps"]
         SY6["Payment systems<br/>PSS Act, RTGS, NEFT, UPI, CBDC"]
         SY7["DICGC<br/>deposit insurance up to Rs 5 lakh"]
