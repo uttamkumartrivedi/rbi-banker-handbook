@@ -243,6 +243,8 @@ flowchart TD
 | Deputy Governor | **Shri Shirish Chandra Murmu** | 9 Oct 2025 | Former Comptroller and Auditor General; former J&K Lieutenant Governor |
 | Deputy Governor | **Shri Rohit Jain** | 4 May 2026 | Three-year term; succeeded Shri T. Rabi Sankar |
 
+Full list of all 26 Governors → [docs/01-history-and-law.md#7-governors-the-full-list](docs/01-history-and-law.md#7-governors-the-full-list).
+
 ### Monetary Policy Committee (December 2026)
 
 | Member | Role |
